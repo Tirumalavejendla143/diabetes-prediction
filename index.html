@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Prediction Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Diabetes Prediction</h1>
+            <p>Machine Learning Health Prediction Dashboard</p>
+        </div>
+        <span class="status">● System Ready</span>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome">
+            <h2>Welcome to the Prediction Dashboard</h2>
+            <p>Enter the required measurements to generate predictions using three machine learning models.</p>
+        </section>
+
+        <section class="form-section">
+            <h2>Patient Information</h2>
+
+            <form id="predictionForm">
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Number of Pregnancies</label>
+                        <input type="number" id="num_preg" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Glucose Concentration</label>
+                        <input type="number" id="glucose_conc" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Diastolic Blood Pressure</label>
+                        <input type="number" id="diastolic_bp" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Skin Thickness</label>
+                        <input type="number" id="thickness" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Insulin</label>
+                        <input type="number" id="insulin" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>BMI</label>
+                        <input type="number" id="bmi" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Diabetes Pedigree Function</label>
+                        <input type="number" id="diab_pred" min="0" step="any" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Age</label>
+                        <input type="number" id="age" min="1" step="any" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="predictButton">
+                    Generate Prediction
+                </button>
+
+            </form>
+        </section>
+
+        <section class="results-section">
+            <h2>Prediction Results</h2>
+            <div id="results">
+                <p>Your model predictions will appear here.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Educational project only. Predictions are not medical diagnoses.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
